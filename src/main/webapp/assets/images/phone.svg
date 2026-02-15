@@ -1,0 +1,14 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="720" height="480" viewBox="0 0 380 240" role="img" aria-label="PHONE">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0891b2"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+  </defs>
+  <rect width="380" height="240" fill="url(#g)"/>
+  <circle cx="64" cy="44" r="76" fill="rgba(255,255,255,0.12)"/>
+  <circle cx="338" cy="208" r="92" fill="rgba(255,255,255,0.1)"/>
+  <rect x="154" y="76" width="72" height="114" rx="16" fill="rgba(255,255,255,0.2)" stroke="rgba(255,255,255,0.78)"/><circle cx="190" cy="174" r="4" fill="rgba(255,255,255,0.82)"/>
+  <text x="24" y="204" fill="rgba(255,255,255,0.95)" font-family="Segoe UI, Arial" font-size="24" font-weight="700">PHONE</text>
+  <text x="24" y="224" fill="rgba(255,255,255,0.8)" font-family="Segoe UI, Arial" font-size="12">Bogdan Market</text>
+</svg>
